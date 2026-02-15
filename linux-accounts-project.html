@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Linux User & Domain Account Management - Jabari Augustin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="project">
+    <header>
+        <h1>Linux User &amp; Domain Account Management (CNT 4603)</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Back to Resume</a></li>
+                <li><a href="linux-accounts-project.html">Linux Account Management Project</a></li>
+                <li><a href="powershell-automation-project.html">PowerShell Automation Project</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <header>
+                <h2>Project Overview</h2>
+            </header>
+
+            <!-- Image section -->
+            <figure>
+                <img src="images/linux-accounts.png"
+                     alt="Linux login screen showing multiple user accounts on Ubuntu">
+                <figcaption>
+                    Ubuntu login screen showing the administrator and newly created local and domain users for the
+                    savn.local domain.
+                </figcaption>
+            </figure>
+
+            <!-- Description -->
+            <section aria-labelledby="linux-description-heading">
+                <h3 id="linux-description-heading">Description</h3>
+                <p>
+                    As part of <strong>CNT 4603: System Administration and Maintenance</strong>, I completed a lab
+                    focused on managing local and domain user accounts in a Linux-based domain environment.
+                    Working on an Ubuntu domain controller for the <code>savn.local</code> domain, I used command-line
+                    tools to create organizational units, local users, and domain users, and to manage their
+                    passwords and privileges.
+                </p>
+                <p>
+                    The project included editing sensitive system files such as <code>/etc/shadow</code> to unlock
+                    accounts, creating and assigning groups like <code>Administration</code>, and configuring sudo
+                    access so that members of the Administration group could perform privileged tasks. I verified
+                    the configuration by switching users, checking group membership, and confirming that all users
+                    appeared on the graphical login screen and could authenticate successfully.
+                </p>
+            </section>
+
+            <!-- Skills Learned -->
+            <section aria-labelledby="linux-skills-heading">
+                <h3 id="linux-skills-heading">Skills Learned</h3>
+                <ul>
+                    <li>Creating and managing local and domain user accounts on Linux servers.</li>
+                    <li>Configuring and editing key system files such as <code>/etc/shadow</code> safely.</li>
+                    <li>Creating and managing groups and assigning users to groups.</li>
+                    <li>Configuring sudo access for administrative groups using <code>visudo</code>.</li>
+                    <li>Using terminal commands such as <code>id</code>, <code>passwd</code>, and <code>su</code>
+                        to verify permissions and account status.</li>
+                    <li>Understanding the relationship between domain controllers, local users, and domain users
+                        in a small lab environment.</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jabari Augustin</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PowerShell Installation & Automation - Jabari Augustin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="project">
+    <header>
+        <h1>PowerShell Installation &amp; Automation (CNT 4603)</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Back to Resume</a></li>
+                <li><a href="linux-accounts-project.html">Linux Account Management Project</a></li>
+                <li><a href="powershell-automation-project.html">PowerShell Automation Project</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <header>
+                <h2>Project Overview</h2>
+            </header>
+
+            <!-- Image section -->
+            <figure>
+                <img src="images/powershell-automation.png"
+                     alt="Terminal window showing PowerShell script output on login">
+                <figcaption>
+                    PowerShell script running on a Linux server and displaying a time-based welcome message on login.
+                </figcaption>
+            </figure>
+
+            <!-- Description -->
+            <section aria-labelledby="ps-description-heading">
+                <h3 id="ps-description-heading">Description</h3>
+                <p>
+                    In this <strong>CNT 4603: System Administration and Maintenance</strong> project, I installed
+                    Microsoft PowerShell on two Ubuntu servers (a domain controller and a client server) and used
+                    it together with shell scripts to automate a custom login message over SSH.
+                </p>
+                <p>
+                    I first reconfigured DNS settings on the domain controller so it could reach the internet,
+                    then downloaded the stable PowerShell release from GitHub, extracted it into a dedicated
+                    <code>powershell</code> directory, and made the <code>pwsh</code> binary executable on both
+                    machines. After verifying that PowerShell ran correctly, I created log and scripts directories
+                    and wrote shell and PowerShell scripts that generated a time-based welcome message and logged
+                    activity. The automation was completed by updating configuration files so that the script
+                    executed automatically whenever the user connected to the client server via SSH.
+                </p>
+            </section>
+
+            <!-- Skills Learned -->
+            <section aria-labelledby="ps-skills-heading">
+                <h3 id="ps-skills-heading">Skills Learned</h3>
+                <ul>
+                    <li>Installing and configuring PowerShell on Linux using terminal commands.</li>
+                    <li>Working with DNS settings and configuration files to enable internet connectivity.</li>
+                    <li>Creating and managing directories and log files for scripts.</li>
+                    <li>Writing and editing shell scripts and PowerShell scripts to automate tasks.</li>
+                    <li>Using SSH and SFTP to securely connect to remote servers and transfer files.</li>
+                    <li>Setting file permissions and using executables safely on Linux.</li>
+                    <li>Configuring login behavior so scripts run automatically for a user session.</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jabari Augustin</p>
+    </footer>
+</body>
+</html>

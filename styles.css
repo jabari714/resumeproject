@@ -1,0 +1,261 @@
+/* ===============================
+   Jabari Augustin Resume Site CSS
+   No frameworks • Responsive layout
+   Mobile target: 412px
+   Desktop target: 1920px
+   =============================== */
+
+:root{
+  --bg: #0b1220;
+  --panel: #0f1a30;
+  --panel-2:#0c172c;
+  --text:#eaf0ff;
+  --muted:#b8c4e6;
+  --accent:#6ea8ff;
+  --line: rgba(234,240,255,.14);
+  --shadow: 0 12px 28px rgba(0,0,0,.35);
+  --radius: 16px;
+  --max: 1100px;
+}
+
+*{ box-sizing:border-box; }
+html{ color-scheme: dark; }
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background:
+    radial-gradient(900px 520px at 15% 10%, rgba(110,168,255,.18), transparent 60%),
+    radial-gradient(900px 520px at 85% 0%, rgba(110,168,255,.10), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+
+/* Accessibility */
+:focus-visible{
+  outline: 3px solid rgba(110,168,255,.65);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+a{ color: var(--accent); text-decoration: none; }
+a:hover{ text-decoration: underline; }
+
+/* Header */
+body > header{
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(15,26,48,.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+body > header{
+  padding: 18px 16px;
+}
+
+body > header h1{
+  margin: 0 0 6px 0;
+  font-size: clamp(1.6rem, 2.3vw, 2.3rem);
+  letter-spacing: .2px;
+}
+
+body > header p{
+  margin: 6px 0;
+  color: var(--muted);
+}
+
+body > header p a{
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: rgba(110,168,255,.55);
+}
+
+/* Nav */
+nav ul{
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+nav a{
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(12,23,44,.65);
+  text-decoration: none;
+  color: var(--text);
+}
+
+nav a:hover{
+  background: rgba(110,168,255,.12);
+  text-decoration: none;
+}
+
+/* Main container */
+main{
+  max-width: var(--max);
+  margin: 22px auto 44px;
+  padding: 0 16px;
+}
+
+/* Cards / Sections */
+main > section,
+main > article > section,
+main > article{
+  background: linear-gradient(180deg, rgba(15,26,48,.92), rgba(12,23,44,.92));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+main > section{
+  padding: 18px 16px;
+  margin: 14px 0;
+}
+
+main h2{
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+  letter-spacing: .2px;
+}
+
+main h3{
+  margin: 0 0 6px 0;
+  font-size: 1.05rem;
+}
+
+main p{ margin: 10px 0; }
+
+/* Lists */
+main ul{
+  margin: 10px 0 0 0;
+  padding-left: 20px;
+}
+
+main li{ margin: 7px 0; color: var(--text); }
+
+/* Project articles inside Projects section */
+#projects-heading + article,
+section[aria-labelledby="projects-heading"] article{
+  border-top: 1px dashed rgba(234,240,255,.18);
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+section[aria-labelledby="projects-heading"] article:first-of-type{
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+section[aria-labelledby="projects-heading"] h3 a{
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: rgba(110,168,255,.55);
+}
+
+section[aria-labelledby="projects-heading"] h3 a:hover{
+  text-decoration-color: var(--accent);
+}
+
+/* Project pages */
+figure{
+  margin: 14px 0;
+  padding: 12px;
+  background: rgba(12,23,44,.55);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid rgba(234,240,255,.10);
+}
+
+figcaption{
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+code{
+  background: rgba(110,168,255,.12);
+  border: 1px solid rgba(110,168,255,.22);
+  padding: 0 .35em;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer{
+  max-width: var(--max);
+  margin: 0 auto 26px;
+  padding: 0 16px;
+  color: var(--muted);
+}
+
+footer p{
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin: 0;
+}
+
+/* ===============================
+   Responsive Layout
+   =============================== */
+
+/* MOBILE FIRST: 412px works naturally */
+
+/* Slightly wider phones / small tablets */
+@media (min-width: 600px){
+  nav ul{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* DESKTOP/LAPTOP: 1920px target */
+@media (min-width: 900px){
+  body > header{
+    padding: 22px 22px;
+  }
+
+  /* Header becomes two-column: identity + nav */
+  body > header{
+    display: grid;
+    grid-template-columns: 1.35fr .65fr;
+    align-items: start;
+    gap: 18px;
+  }
+
+  body > header nav{ margin-top: 4px; }
+  nav ul{ grid-template-columns: 1fr; }
+
+  main{
+    margin-top: 28px;
+  }
+
+  /* Resume page: turn the main sections into a 2-column grid */
+  .resume main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+
+  /* Make objective span both columns (nice hero section) */
+  .resume section[aria-labelledby="objective-heading"]{ grid-column: 1 / -1; }
+
+  /* Slightly larger type for big screens */
+  main h2{ font-size: 1.25rem; }
+  main h3{ font-size: 1.08rem; }
+}
+
+/* Extra-wide screens: keep content readable */
+@media (min-width: 1400px){
+  :root{ --max: 1200px; }
+}
